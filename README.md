@@ -1,72 +1,61 @@
 # Customizing Blazor ListView using Templates 
 
-**Repository Description**  
-This repository contains a **Blazor WebAssembly sample application** that demonstrates how to **customize the Syncfusion Blazor ListView component using templates**.
+This repository contains a **Blazor WebAssembly sample application** that demonstrates how to **customize the Syncfusion Blazor ListView component using templates**. The sample shows how to customize the ListView **header**, **list item**, and **group header** using template support, enabling developers to build rich, flexible, and visually customized list‑based user interfaces.
 
-The sample shows how to customize the ListView **header**, **list item**, and **group header** using template support, enabling developers to build rich, flexible, and visually customized list‑based user interfaces.
+## Overview
 
-## Project Overview
-The purpose of this project is to help developers understand how to use **template customization** in the Syncfusion Blazor ListView component. It provides a working example of applying templates to different parts of the ListView to improve layout, styling, and content presentation.
+The purpose of this project is to help developers understand how to use **template customization** in the Syncfusion [Blazor ListView](https://www.syncfusion.com/blazor-components/blazor-listview) component. It provides a working example of applying templates to different parts of the ListView to improve layout, styling, and content presentation.
 
 ## Features
-- Integration of Syncfusion **Blazor ListView**
-- Customize ListView **header**, **items**, and **group headers**
-- Template‑based rendering for flexible UI design
-- Blazor WebAssembly‑based application structure
-- Clean and extensible sample implementation
+
+- **Custom Item Templates** - Demonstrates how to customize the appearance of ListView items using templates.
+- **Rich Content Rendering** - Displays multiple data fields, images, icons, and formatted content within each ListView item.
+- **Flexible Layout Design** - Enables the creation of visually appealing list layouts tailored to specific application requirements.
+- **Data Binding Support** - Binds ListView items to a data source and dynamically renders content through templates.
+- **Enhanced User Experience** - Improves readability and usability by presenting information in a structured, customized format.
+- **Template-Based Customization** - Showcases how to override the default ListView item rendering with custom UI elements.
+- **Responsive Presentation** - Maintains a consistent viewing experience across desktop, tablet, and mobile devices.
+- **Syncfusion ListView Integration** - Demonstrates the configuration and usage of the Syncfusion ListView component in a Blazor application.
+- **Modern UI Design** - Enables the creation of card-style and content-rich list interfaces using Blazor templates.
+- **Reusable Template Approach** - Provides a foundation for building customized ListView experiences across different business scenarios.
 
 ## Prerequisites
-Ensure the following requirements are met before running this project:
-- Visual Studio 2022  
-- .NET SDK compatible with Blazor WebAssembly  
-- Syncfusion Blazor packages  
-- Valid Syncfusion license key (if required)
 
-## Installation
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-### Clone the Repository
-Clone the repository and navigate to the project directory:
-```bash
-git clone https://github.com/SyncfusionExamples/customizing-blazor-listview-using-templates.git
-```
-### Restore Dependencies
-Restore the required NuGet packages:
+## How to run the project
+
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`CustomListviewUsingTemplate.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `CustomListviewUsingTemplate.csproj` file is located.
+* Restore the project dependencies:
+
 ```bash
 dotnet restore
 ```
-### Running the Application
-Run the Blazor WebAssembly application using:
+
+* Run the application:
+
 ```bash
 dotnet run
 ```
-Open the browser and navigate to the application URL shown in the terminal. The customized Blazor ListView will be rendered with template‑based content.
 
-## Configuration
-The ListView customization is achieved through template definitions in the Blazor components. You can extend this configuration to:
-- Modify ListView item layouts
-- Customize group headers for organized data display
-- Apply styles, icons, or additional content using templates
-- Combine ListView templates with other Syncfusion Blazor components
+Open the URL displayed in the terminal after the application starts.
 
-## Documentation
-- General Syncfusion documentation:
-https://help.syncfusion.com/
-- Blazor Introduction:
-https://blazor.syncfusion.com/documentation/introduction
-- Blazor ListView – Getting Started:
-https://blazor.syncfusion.com/documentation/listview/getting-started
 
-## Additional Resources
-- Template customization guide:
-https://blazor.syncfusion.com/documentation/listview/customizing-templates/
-- Online ListView template demos:
-https://blazor.syncfusion.com/demos/listview/list-templates
+## References
 
-## Troubleshooting
-- Ensure NuGet packages are restored successfully.
-- Verify the Syncfusion license key is registered.
-- Rebuild the solution if UI changes are not reflected.
-- Check browser console and build logs for runtime errors.
+**Documentation**: https://blazor.syncfusion.com/documentation/listview/customizing-templates
 
-## Support
-For detailed API references, ListView template customization guidance, and advanced Blazor scenarios, refer to the Syncfusion Blazor documentation links provided above.
+**Online example**: https://blazor.syncfusion.com/demos/listview/list-templates?theme=fluent2
